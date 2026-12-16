@@ -58,7 +58,7 @@
     "playwright": "^1.64.1",
     "tailwindcss": "^4.3.3",
     "typescript": "catalog:",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "vitest": "catalog:",
     "vitest-browser-react": "^2.3.0"
   }
